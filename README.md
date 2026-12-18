@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:30](https://raw.githubusercontent.com/cuic19053-hue/yl-school-bids/main/media/demo.mp4)**　每箱便宜6元，怎么还亏了？
+
+[![点击观看 03 学校报价与投标 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-school-bids/main/media/demo.mp4)
+
+00:00 核对箱价　·　00:32 拆分批次　·　00:58 比较毛利
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-school-bids/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **03 · 余料能跨几批，报价才不亏**　打开项目后按 Alt + T。把合购批数改为 4、10、20。留意何时少买一箱、何时转盈。
 
 合成样例核对　原例每批独买亏 771.60 元，整月共用盈利 26.40 元。只改变单品采购成本。试算可导出并在本机复算，不改写业务单据。
